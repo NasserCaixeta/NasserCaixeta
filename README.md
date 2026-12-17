@@ -55,10 +55,6 @@
 </p>
 
 <p align="center">
-<img src="assets/cp/contrib.svg" width="100%" alt="Contribuições do último ano sendo destruídas, commit por commit, por um choque vermelho de cyberpsicose">
-</p>
-
-<p align="center">
 <img src="assets/cp/secao-contato.svg" width="100%" alt="// 06 :: Contato">
 <img src="assets/cp/canal.svg" width="100%" alt="Vamos construir algo inteligente? Aberto a vagas e projetos de engenharia de IA e desenvolvimento full stack.">
 </p>
@@ -67,4 +63,8 @@
 <a href="https://nassercaixeta.dev"><img src="assets/cp/pill-portfolio.svg" height="40" alt="Portfólio"></a>
 <a href="https://www.linkedin.com/in/nasser-caixeta"><img src="assets/cp/pill-linkedin.svg" height="40" alt="LinkedIn"></a>
 <a href="mailto:nassercaixeta.profissional@gmail.com"><img src="assets/cp/pill-email.svg" height="40" alt="E-mail"></a>
+</p>
+
+<p align="center">
+<img src="assets/cp/contrib.svg" width="100%" alt="Contribuições do último ano sendo destruídas, commit por commit, por um choque vermelho de cyberpsicose">
 </p>

@@ -29,9 +29,9 @@ md = [
     block(img('secao-stack', '// 04 :: Stack'), img('stack', 'Stack: ' + '; '.join(f'{a}: {b}' for a, b in PERFIL['stack']))), '',
     block(img('secao-status', '// 05 :: Status neural')), '',
     block('<img src="assets/monitor-cyberpsicose.gif" width="100%" alt="Monitor de cyberpsicose: o sujeito se degradando até virar cyberpsycho">'), '',
-    block(img('contrib', 'Contribuições do último ano sendo destruídas, commit por commit, por um choque vermelho de cyberpsicose')), '',
     block(img('secao-contato', '// 06 :: Contato'), img('canal', ' '.join(PERFIL['cta']))), '',
-    pills(),
+    pills(), '',
+    block(img('contrib', 'Contribuições do último ano sendo destruídas, commit por commit, por um choque vermelho de cyberpsicose')),
 ]
 open(os.path.join(ROOT, 'README.md'), 'w').write('\n'.join(md) + '\n')
 print('README.md ok')
